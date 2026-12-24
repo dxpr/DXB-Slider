@@ -1,6 +1,7 @@
 const gulp = require('gulp');
 const uglify = require('gulp-uglify');
-const cssnano = require('gulp-cssnano');
+const postcss = require('gulp-postcss');
+const cssnano = require('cssnano');
 const rename = require('gulp-rename');
 
 // Minify JavaScript
@@ -14,7 +15,7 @@ gulp.task('minify-js', function() {
 // Minify CSS
 gulp.task('minify-css', function() {
   return gulp.src('dxb-slider.css')
-    .pipe(cssnano())
+    .pipe(postcss([cssnano()]))
     .pipe(rename({ suffix: '.min' }))
     .pipe(gulp.dest('.'));
 });
