@@ -40,8 +40,8 @@
   },
   "homepage": "https://github.com/dxpr/DXB-Slider#readme",
   "devDependencies": {
-    "@commitlint/cli": "^19.5.0",
-    "@commitlint/config-conventional": "^19.5.0",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "cssnano": "^10.2.0",
     "gulp": "^5.0.0",
     "gulp-postcss": "^10.0.0",
@@ -50,6 +50,6 @@
     "husky": "^9.1.6",
     "jsdom": "^31.3.0",
     "postcss": "^8.5.35",
-    "vitest": "^4.1.12"
+    "vitest": "^5.1.2"
   }
 }
