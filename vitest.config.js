@@ -3,7 +3,7 @@
 
    export default defineConfig({
      test: {
-       environment: 'jsdom', // Use jsdom for DOM testing
+       environment: 'node', // The tests build their own jsdom window
        globals: true, // Enable global APIs like describe, it, expect
      },
    });
